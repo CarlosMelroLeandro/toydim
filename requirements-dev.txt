@@ -1,0 +1,12 @@
+# Install the library first: pip install -e .
+-r requirements.txt
+
+# Jupyter / notebook environment (pinned to tested versions)
+jupyter==1.1.1
+jupyterlab==4.6.0
+ipykernel==7.3.0
+ipywidgets==8.1.8
+notebook==7.6.0
+numpy==2.5.0
+scipy==1.18.0
+matplotlib==3.11.0
